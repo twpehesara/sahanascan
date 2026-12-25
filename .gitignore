@@ -31,3 +31,9 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Extra build outputs & OS files
+*.aab
+output-metadata.json
+.DS_Store
+Thumbs.db
