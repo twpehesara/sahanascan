@@ -1,5 +1,29 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="primary">#0F6B6E</color>
+    <color name="primary_dark">#094A4D</color>
+    <color name="primary_light">#DCEFEF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="secondary">#D97706</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#FEF3C7</color>
+    <color name="secondary_container_dark">#4A3106</color>
+    <color name="background_light">#F6F8F8</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_variant_light">#E9F0F0</color>
+    <color name="text_primary">#152020</color>
+    <color name="text_secondary">#536565</color>
+    <color name="outline_light">#CBD5D5</color>
+    <color name="background_dark">#0F1717</color>
+    <color name="surface_dark">#172222</color>
+    <color name="surface_variant_dark">#203030</color>
+    <color name="text_primary_dark">#E6EEEE</color>
+    <color name="text_secondary_dark">#A3B5B5</color>
+    <color name="primary_dark_mode">#5CC1C4</color>
+    <color name="on_primary_dark_mode">#063234</color>
+    <color name="outline_dark">#334545</color>
+    <color name="status_success">#1E7E4B</color>
+    <color name="status_warning">#B45309</color>
+    <color name="status_error">#B91C1C</color>
 </resources>

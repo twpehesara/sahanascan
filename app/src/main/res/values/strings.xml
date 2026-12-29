@@ -1,3 +1,28 @@
 <resources>
-    <string name="app_name">sahanascan</string>
+    <string name="app_name">SahanaScan</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_checklist">Checklist</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_account">Account</string>
+    <string name="lang_english">English</string>
+    <string name="lang_sinhala">සිංහල</string>
+    <string name="lang_tamil">தமிழ்</string>
+    <string name="home_title">Form Guides</string>
+    <string name="home_subtitle">Understand government and bank forms offline</string>
+    <string name="search_forms_hint">Search forms by name or category</string>
+    <string name="scanner_title">Scan Form</string>
+    <string name="action_capture">Capture Photo</string>
+    <string name="action_gallery">Choose from Gallery</string>
+    <string name="action_select_manual">Select Manually</string>
+    <string name="guide_detail_title">Step-by-Step Guide</string>
+    <string name="action_read_aloud">Read Aloud</string>
+    <string name="action_stop_audio">Stop</string>
+    <string name="action_save_guide">Save Guide</string>
+    <string name="checklist_title">Document Checklist</string>
+    <string name="saved_title">Saved Guides</string>
+    <string name="auth_title">Account Sync</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
 </resources>
